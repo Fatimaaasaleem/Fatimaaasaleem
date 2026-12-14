@@ -43,7 +43,7 @@
 
 # Hello, world.
 
-I'm **Fatima** — a Computer Science undergraduate at the International Islamic University Islamabad.
+I'm **Fatima** — a Computer Science undergraduate.
 
 I'm interested in the space where technology, creativity, and problem-solving meet. I enjoy exploring machine learning, building AI-powered applications, working with real-world datasets, and turning ideas into things that actually work.
 
