@@ -1,119 +1,309 @@
-<div align="center">
+\<!--
+&#x20; FATIMA'S GITHUB PROFILE
+&#x20; Theme: Dark academia / vintage developer scrapbook
+&#x20; Palette: Obsidian, charcoal, oxblood, muted tomato, antique cream, sage
+\-->
 
-<img src="./banner.svg" alt="Fatima A. Saleem, Aspiring AI Engineer. BS Computer Science, Class of 2027." width="100%">
+\<div align="center">
 
-<a href="https://github.com/Fatimaaasaleem">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=24C1E0&center=true&vCenter=true&width=640&height=45&lines=Building+practical+AI+solutions%2C+one+experiment+at+a+time;Exploring+ML%2C+LLMs+%26+RAG;Learning+by+building%2C+breaking+and+fixing;Curious+about+how+things+actually+work" alt="Building practical AI solutions, one experiment at a time.">
-</a>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=171817&height=170&section=header&text=hey,%20i](https://capsule-render.vercel.app/api?type=rect\&color=171817\&height=170\&section=header\&text=hey,%20i)'m%20fatima!&fontSize=48&fontColor=E8D8C5&fontAlignY=45&desc=computer%20science%20student%20%7C%20developer%20%7C%20curious%20mind&descAlignY=72&descSize=14&descColor=D17B60" width="100%"/>
 
-</div>
+\<br/>
 
-<br>
+**✳ building things, figuring things out, and making the internet a little more interesting. ✳**
 
-## 👋 About Me
+\<br/>
 
-I'm a BS Computer Science student (class of 2027) working toward a career as an AI engineer. I like understanding how things actually work, trying ideas out, and learning by building.
 
-Right now I'm building a machine learning classifier for air quality as an internship project, and prototyping a Retrieval-Augmented Generation pipeline on the side. I learn through small, honest experiments that I improve step by step.
+
+\
+
+
+\</div>
+
+---
+
+## 01 / a little introduction
 
 ```python
 class Fatima:
-    studying   = "BS Computer Science, class of 2027"
-    aiming_for = "AI Engineer"
-    building   = ["Air quality classifier (internship)", "RAG prototype (in progress)"]
-    exploring  = ["LLM apps", "AI agents", "computer vision"]
-    approach   = "experiment, break it, understand it, repeat"
+    def __init__(self):
+        self.role = "Computer Science Undergraduate"
+        self.university = "International Islamic University Islamabad"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Software Engineering",
+            "Data Science",
+            "Creative Development"
+        ]
+        self.primary_language = "Python"
+        self.current_mission = "Build meaningful software"
+
+    def philosophy(self):
+        return "Understand deeply. Build thoughtfully. Keep improving."
 ```
 
-<div align="center"><img src="./divider.svg" alt="" width="100%"></div>
+I'm a Computer Science undergraduate with a growing interest in the intersection of artificial intelligence, machine learning, and software engineering.
 
-## 🧰 Technical Skills
+I enjoy taking ideas from the initial research and experimentation stage all the way to functional applications. Whether it's training a classification model, exploring how AI systems can understand context, designing an application interface, or figuring out a particularly stubborn bug, I like understanding the entire process rather than just getting something to work.
 
-**Languages & Data**<br>
-![Python](https://img.shields.io/badge/Python-4285F4?style=for-the-badge&logo=python&logoColor=white&labelColor=0A0D16)
-![Pandas](https://img.shields.io/badge/Pandas-A142F4?style=for-the-badge&logo=pandas&logoColor=white&labelColor=0A0D16)
-![NumPy](https://img.shields.io/badge/NumPy-24C1E0?style=for-the-badge&logo=numpy&logoColor=white&labelColor=0A0D16)
+I'm especially interested in building software that is not only technically sound but also genuinely useful and thoughtfully designed.
 
-**Machine Learning**<br>
-![scikit-learn](https://img.shields.io/badge/scikit--learn-FBBC05?style=for-the-badge&logo=scikitlearn&logoColor=0A0D16&labelColor=0A0D16)
-![Jupyter](https://img.shields.io/badge/Jupyter-EA4335?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=0A0D16)
+I believe the best way to learn technology is to work with it, question it, break things, understand why they broke, and build something better.
 
-**LLMs & Retrieval** *(learning)*<br>
-![FAISS](https://img.shields.io/badge/FAISS-34A853?style=for-the-badge&labelColor=0A0D16)
-![LLM Applications](https://img.shields.io/badge/LLM%20Applications-A142F4?style=for-the-badge&labelColor=0A0D16)
+---
 
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-EA4335?style=for-the-badge&logo=git&logoColor=white&labelColor=0A0D16)
-![GitHub](https://img.shields.io/badge/GitHub-24C1E0?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0D16)
-![VS Code](https://img.shields.io/badge/VS%20Code-A142F4?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0A0D16)
+## 02 / the academic side
 
-<div align="center"><img src="./divider.svg" alt="" width="100%"></div>
+**Bachelor of Science in Computer Science**
 
-## 🚀 Featured Projects
+International Islamic University Islamabad (IIUI)
 
-### [Machine Learning-Based Air Quality Classification System](https://github.com/Fatimaaasaleem/air-quality-classification)
+Currently pursuing my undergraduate degree, with particular interests in:
 
-![Status: ongoing](https://img.shields.io/badge/status-ongoing-FBBC05?style=flat-square&labelColor=0A0D16)
-![Internship project](https://img.shields.io/badge/type-internship%20project-24C1E0?style=flat-square&labelColor=0A0D16)
+- Artificial Intelligence and Intelligent Systems
+- Machine Learning and Predictive Modelling
+- Data Science and Statistical Analysis
+- Software Development and Architecture
+- Human-Centred Application Design
 
-An ongoing machine learning project investigating how pollutant measurements can be used to classify air quality into six categories.
+My academic interests have increasingly moved towards applied machine learning: understanding how models learn, how they behave on unseen data, and whether their performance holds up beyond the dataset on which they were developed.
 
-**Current work:**
-- 🔍 Dataset evaluation
-- 🧪 Data-quality investigation
-- 🛠️ Preprocessing experiments
-- 🎯 Establishing a reliable classification baseline
+I enjoy the combination of theoretical understanding and practical experimentation that goes into building reliable systems.
 
-![Python](https://img.shields.io/badge/Python-4285F4?style=flat-square&logo=python&logoColor=white&labelColor=0A0D16)
-![Pandas](https://img.shields.io/badge/Pandas-A142F4?style=flat-square&logo=pandas&logoColor=white&labelColor=0A0D16)
-![NumPy](https://img.shields.io/badge/NumPy-24C1E0?style=flat-square&logo=numpy&logoColor=white&labelColor=0A0D16)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-FBBC05?style=flat-square&logo=scikitlearn&logoColor=0A0D16&labelColor=0A0D16)
-![Jupyter](https://img.shields.io/badge/Jupyter-EA4335?style=flat-square&logo=jupyter&logoColor=white&labelColor=0A0D16)
+---
 
-<br>
+## 03 / things i've been building
 
-### 🧬 RAG Prototype *(experimental)*
+### ✳ 01. Machine Learning-Based Air Quality Classification System
 
-![Status: in progress](https://img.shields.io/badge/status-in%20progress-FBBC05?style=flat-square&labelColor=0A0D16)
-![Repository: not yet public](https://img.shields.io/badge/repository-not%20yet%20public-2A2F4A?style=flat-square&labelColor=0A0D16)
+**Applied Machine Learning · Research · Data Science · Streamlit**
 
-A learning project exploring Retrieval-Augmented Generation: document chunking, embeddings, a FAISS vector index, and an LLM API to answer questions over documents. Still being built, not a finished application.
+An end-to-end machine learning project developed as part of my BSCS internship.
 
-![FAISS](https://img.shields.io/badge/FAISS-34A853?style=flat-square&labelColor=0A0D16)
-![Embeddings](https://img.shields.io/badge/Embeddings-34A853?style=flat-square&labelColor=0A0D16)
-![LLM API](https://img.shields.io/badge/LLM%20API-A142F4?style=flat-square&labelColor=0A0D16)
+The central research question is:
 
-<div align="center"><img src="./divider.svg" alt="" width="100%"></div>
+*How well do machine learning models generalize across different cities, time periods, and datasets when classifying air quality?*
 
-## 🌱 Currently Learning
+Rather than treating model accuracy as the only measure of success, this project explores model development, evaluation, reliability, and generalization.
 
-- 🤖 **LLM applications and RAG**: building retrieval pipelines that give grounded answers
-- 🕹️ **AI agents and automation**: connecting models to tools and workflows
-- 👁️ **Computer vision**: understanding how machines work with images
-- 🔁 **Reusable, reliable ML pipelines**: moving from one-off notebooks to repeatable workflows
+**What went into it:**
 
-<div align="center"><img src="./divider.svg" alt="" width="100%"></div>
+- Worked with the City Hour Air Quality Dataset containing approximately 578,795 processed observations.
+- Explored environmental pollutant measurements and their relationship with air quality categories.
+- Performed data cleaning, preprocessing, missing-value handling, and feature preparation.
+- Investigated and addressed target leakage during dataset preparation.
+- Compared multiple machine learning algorithms.
+- Performed hyperparameter tuning and model selection.
+- Evaluated models using accuracy, precision, recall, F1-score, and class-level performance.
+- Developed a final tuned Random Forest classifier.
+- Saved and integrated trained model artifacts for application-level inference.
+- Built an interactive Streamlit application for manual predictions and batch CSV analysis.
 
-## 📊 GitHub Statistics
+**Final model configuration:**
 
-<div align="center">
+| Parameter             | Configuration |
+| --------------------- | ------------- |
+| Algorithm             | Random Forest |
+| Estimators            | 200           |
+| Maximum depth         | 10            |
+| Minimum samples leaf  | 5             |
+| Minimum samples split | 10            |
+| Feature selection     | sqrt          |
+| Class weighting       | Balanced      |
+| Random state          | 42            |
 
-<img height="170" alt="Fatima's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Fatimaaasaleem&show_icons=true&bg_color=0A0D16&title_color=24C1E0&icon_color=FBBC05&text_color=C9D1D9&border_color=2A2F4A">
-<img height="170" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fatimaaasaleem&layout=compact&langs_count=6&bg_color=0A0D16&title_color=A142F4&text_color=C9D1D9&border_color=2A2F4A">
+**Validation results:**
 
-<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Fatimaaasaleem&bg_color=0A0D16&color=C9D1D9&line=24C1E0&point=FBBC05&area=true&area_color=A142F4&hide_border=true&hide_title=true">
+| Metric         | Result |
+| -------------- | -----: |
+| Accuracy       | 59.54% |
+| Macro F1-score | 55.44% |
 
-</div>
+*These are validation results, not held-out test results.*
 
-<div align="center"><img src="./divider.svg" alt="" width="100%"></div>
+**Technology stack:**
 
-## 💬 Connect
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Streamlit` `Joblib`
 
-[![GitHub](https://img.shields.io/badge/GitHub-Fatimaaasaleem-4285F4?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0D16)](https://github.com/Fatimaaasaleem)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fatima%20Saleem-A142F4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0D16)](https://www.linkedin.com/in/fatima-saleem-3946772a5)
+**What I'm learning from this project:**
 
-<div align="center">
+Model development is only one part of machine learning. Dataset quality, leakage prevention, evaluation methodology, class imbalance, and generalization are just as important.
 
-<img src="./footer.svg" alt="Build. Learn. Grow. Repeat." width="100%">
+The goal is to understand not simply whether a model performs well, but where, why, and under what conditions it can be trusted.
 
-</div>
+Repository: [Air Quality Classification](https://github.com/Fatimaaasaleem/air-quality-classification)
+
+---
+
+### ✳ 02. Talking Tomatoes
+
+**Conversational AI · Recommendation Systems · Full Application Development**
+
+A personal AI-powered movie and television companion built around a simple idea:
+
+*Entertainment discovery should feel like having a conversation with someone who understands your taste.*
+
+Talking Tomatoes is designed to go beyond a basic movie recommendation interface. It combines conversational AI, personalized discovery, viewing history, user preferences, and structured entertainment data into one application.
+
+**Core features and engineering work:**
+
+- Integrated conversational AI using Gemini through an OpenAI-compatible API.
+- Integrated TMDB for movie and television discovery and metadata.
+- Developed a tool-calling architecture that allows the AI to interact with application functionality.
+- Implemented personalized movie and TV recommendations.
+- Built persistent user preferences and viewing-history management.
+- Developed watchlist and personal library functionality.
+- Implemented individual media ratings, including rating updates and clearing.
+- Added recommendation feedback and viewing-history-aware recommendations.
+- Developed conversational context management to maintain relevant conversation history.
+- Implemented spoiler-aware television discussions using season and episode progress.
+- Designed safeguards against discussing episodes beyond the user's viewing progress.
+- Added friendly error handling for API timeouts, connection failures, authentication issues, and rate limits.
+- Integrated a secondary AI provider as an additional provider option.
+- Used SQLite for persistent application data.
+
+**Technology stack:**
+
+`Python` `Streamlit` `SQLite` `Gemini API` `TMDB API` `REST APIs`
+
+**What makes this project interesting to me:**
+
+It combines several areas of software development into one system: conversational AI, database design, external API integration, recommendation logic, application architecture, and user experience.
+
+It's also a reminder that a good AI application is much more than a chat interface. The surrounding systems, data, context, and safeguards matter just as much.
+
+Repository: [Talking Tomatoes](https://github.com/Fatimaaasaleem/Talking-Tomatoes)
+
+---
+
+## 04 / my technical toolbox
+
+### Programming languages
+
+\
+
+
+### Machine Learning & Data Science
+
+
+
+\
+
+
+- Data preprocessing and cleaning
+- Exploratory data analysis
+- Supervised machine learning
+- Classification algorithms
+- Feature engineering
+- Hyperparameter tuning
+- Model evaluation and validation
+
+### Application Development
+
+
+
+\
+
+
+- Streamlit application development
+- Relational database fundamentals
+- API integration
+- Application architecture
+- Version control and collaborative workflows
+- UI development and styling
+
+### Artificial Intelligence
+
+- LLM integration and API-based development
+- Conversational application design
+- Tool calling and function execution
+- Context management
+- Recommendation systems
+- Spoiler-aware conversational logic
+
+---
+
+## 05 / currently exploring
+
+A few things I'm actively interested in learning and understanding more deeply:
+
+| Area                    | What interests me                                 |
+| ----------------------- | ------------------------------------------------- |
+| Machine Learning        | Generalization, evaluation, and model reliability |
+| Artificial Intelligence | LLMs, agents, and intelligent applications        |
+| Data Science            | Understanding patterns through data               |
+| Software Engineering    | Maintainability, architecture, and testing        |
+| UI/UX                   | Making functional applications feel intuitive     |
+| Research                | Asking better questions and evaluating evidence   |
+
+I want to keep expanding beyond simply using libraries and frameworks, towards understanding the engineering decisions behind them.
+
+---
+
+## 06 / beyond the terminal
+
+A few things that make me, me.
+
+- **Curiosity:** I like going down rabbit holes and understanding how things actually work.
+- **Independence:** I value learning to figure things out and building things on my own.
+- **Creativity:** I care about aesthetics and design just as much as functionality.
+- **Storytelling:** Movies and television are among my favourite ways to explore different perspectives and ideas.
+- **Cats:** Proud human to Coco and Aimi.
+- **Continuous improvement:** I'd rather build something substantial, learn from it, and improve it than settle for the bare minimum.
+
+I enjoy projects that let me combine technical problem-solving with creativity. I don't want to limit myself to one area of computer science when there's so much left to explore.
+
+---
+
+## 07 / what i'm working towards
+
+I'm interested in growing into a developer who can understand problems at multiple levels: from data and algorithms to system design and the experience of the person using the application.
+
+Some long-term goals:
+
+- Develop deeper expertise in machine learning and AI.
+- Build more robust, production-ready applications.
+- Improve my software engineering and system design skills.
+- Explore research opportunities in applied machine learning.
+- Work on projects that have practical value beyond academic demonstrations.
+- Become more independent and confident in designing and developing complete systems.
+
+I don't have everything figured out, and that's part of the process.
+
+---
+
+## 08 / a little github activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=Fatimaaasaleem&show_icons=true&hide_border=true&bg_color=171817&title_color=D17B60&text_color=E8D8C5&icon_color=87947A&ring_color=D17B60](https://github-readme-stats.vercel.app/api?username=Fatimaaasaleem\&show_icons=true\&hide_border=true\&bg_color=171817\&title_color=D17B60\&text_color=E8D8C5\&icon_color=87947A\&ring_color=D17B60)" width="49%"/> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Fatimaaasaleem&layout=compact&hide_border=true&bg_color=171817&title_color=D17B60&text_color=E8D8C5](https://github-readme-stats.vercel.app/api/top-langs/?username=Fatimaaasaleem\&layout=compact\&hide_border=true\&bg_color=171817\&title_color=D17B60\&text_color=E8D8C5)" width="49%"/>
+
+\<img src="[https://streak-stats.demolab.com?user=Fatimaaasaleem&hide_border=true&background=171817&ring=D17B60&fire=D17B60&currStreakLabel=E8D8C5&sideLabels=E8D8C5&currStreakNum=E8D8C5&sideNums=87947A&dates=A89B8A](https://streak-stats.demolab.com?user=Fatimaaasaleem\&hide_border=true\&background=171817\&ring=D17B60\&fire=D17B60\&currStreakLabel=E8D8C5\&sideLabels=E8D8C5\&currStreakNum=E8D8C5\&sideNums=87947A\&dates=A89B8A)" width="80%"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ✳ a final note
+
+*"little by little, better every build."*
+
+I am still learning, still experimenting, and still figuring out what I'm capable of building.
+
+But one thing is certain: I intend to keep building.
+
+\<br/>
+
+**Thanks for stopping by.**
+
+\<sub>Designed with curiosity, a little chaos, and an unreasonable number of browser tabs open.\</sub>
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=672F35&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=672F35\&height=100\&section=footer)" width="100%"/>
+
+\</div>
