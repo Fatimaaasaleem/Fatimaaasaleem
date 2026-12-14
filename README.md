@@ -1,27 +1,25 @@
 
-<!-- ═══════════════════════════════════════════════════════════════
-     FATIMA — GITHUB PROFILE README
-     Theme: Dark Academia · Vintage Editorial · Developer Journal
-     ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-# ✦ FATIMA ✦
+<br>
 
-### Computer Science Student · AI/ML Enthusiast · Developer
+<sub>✦ THE PERSONAL DEVELOPER ARCHIVE ✦</sub>
 
-*building things, breaking things, learning why they work.*
+# FATIMA
+
+### COMPUTER SCIENCE · ARTIFICIAL INTELLIGENCE · DEVELOPMENT
+
+*Building with curiosity. Learning with intention. Creating with purpose.*
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-171817?style=flat-square&logo=github&logoColor=E8D8C5)](https://github.com/Fatimaaasaleem)
-[![Python](https://img.shields.io/badge/Python-292A26?style=flat-square&logo=python&logoColor=D17B60)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/Machine_Learning-672F35?style=flat-square&logo=scikitlearn&logoColor=E8D8C5)](https://scikit-learn.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-292A26?style=flat-square&logo=streamlit&logoColor=D17B60)](https://streamlit.io/)
+![CS](https://img.shields.io/badge/COMPUTER_SCIENCE-171817?style=for-the-badge&labelColor=672F35)
+![AI](https://img.shields.io/badge/AI_%26_MACHINE_LEARNING-292A26?style=for-the-badge&labelColor=87947A)
+![Developer](https://img.shields.io/badge/DEVELOPER-D17B60?style=for-the-badge&labelColor=171817)
 
 <br>
 
-*— a little curiosity, a lot of coffee, and an unreasonable number of ideas —*
+<sub>INDEPENDENT THINKING · CONTINUOUS LEARNING · THOUGHTFUL BUILDING</sub>
 
 </div>
 
@@ -29,29 +27,52 @@
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td bgcolor="#171817">
 
-## 01 / THE PERSON BEHIND THE CODE
+<sub><font color="#D17B60">01 — THE INTRODUCTION</font></sub>
 
-I'm a **Computer Science undergraduate** at the International Islamic University Islamabad, currently working through my degree and exploring the intersection of software engineering, artificial intelligence, and data science.
+# A little about me.
 
-I enjoy understanding how things work — not just getting something to run, but figuring out the decisions, logic, and engineering behind it.
+<font color="#E8D8C5">
 
-My interests move between machine learning experiments, practical software development, AI-powered applications, and building interfaces that feel as good as they function.
+I'm Fatima, a Computer Science undergraduate at the **International Islamic University Islamabad**, interested in the intersection of artificial intelligence, machine learning, data science, and software development.
 
-I believe in learning by building, questioning assumptions, and making things better with every iteration.
+I enjoy turning ideas into working applications, exploring how systems behave, and understanding the reasoning behind the code — not simply making things work, but making them work well.
+
+My interests range from experimenting with machine learning models to building AI-powered applications and designing interfaces that feel intentional.
+
+I learn best by building things, making mistakes, investigating them, and improving what I've created.
+
+</font>
+
+<font color="#B88A70">Currently pursuing my BS Computer Science degree · Expected graduation: 2027</font>
 
 </td>
-<td width="38%" valign="top">
+</tr>
+</table>
 
-## 02 / CURRENTLY
+## <font color="#D17B60">02 / THE CURRENT CHAPTER</font>
 
-**Studying**
+<table>
+<tr>
+<td bgcolor="#292A26" width="50%">
 
-B.S. Computer Science  
-IIUI · Expected 2027
+<font color="#D17B60">ACADEMICS</font>
 
-**Exploring**
+### Computer Science
+
+<font color="#E8D8C5">International Islamic University Islamabad</font>
+
+<font color="#B88A70">Undergraduate · Expected 2027</font>
+
+</td>
+<td bgcolor="#171817" width="50%">
+
+<font color="#87947A">AREAS OF INTEREST</font>
+
+### What keeps me curious
+
+<font color="#E8D8C5">
 
 - Artificial Intelligence
 - Machine Learning
@@ -59,11 +80,27 @@ IIUI · Expected 2027
 - Software Engineering
 - UI / UX Design
 
-**Working on**
+</font>
 
-- Air Quality Classification
+</td>
+</tr>
+<tr>
+<td bgcolor="#171817">
+
+<font color="#87947A">CURRENTLY BUILDING</font>
+
+- Air Quality Classification System
 - Talking Tomatoes
-- Becoming a better engineer
+
+</td>
+<td bgcolor="#292A26">
+
+<font color="#B88A70">CURRENTLY IMPROVING</font>
+
+- Model evaluation
+- Application architecture
+- Python development
+- Problem-solving
 
 </td>
 </tr>
@@ -71,139 +108,144 @@ IIUI · Expected 2027
 
 ---
 
-## 03 / SELECTED WORK
+## <font color="#D17B60">03 / SELECTED WORK</font>
 
-*A small archive of things I've been building.*
+*Projects, experiments, and ideas brought to life.*
 
-### 01 — Air Quality Classification System
+<table>
+<tr>
+<td bgcolor="#672F35">
 
-<sub>RESEARCH · MACHINE LEARNING · DATA SCIENCE</sub>
+<font color="#E8D8C5">PROJECT 01 · MACHINE LEARNING · DATA SCIENCE</font>
 
-**An ML-based system for classifying air quality using pollutant measurements.**
+# Air Quality Classification System
 
-This project investigates whether machine learning models can meaningfully classify air quality across different observations, cities, and time periods — and how well their performance generalizes beyond the data used during development.
+<font color="#E8D8C5">
 
-The work goes beyond training a model. It includes data cleaning, leakage prevention, preprocessing, model comparison, hyperparameter tuning, evaluation, and deployment through an interactive Streamlit application.
+An end-to-end machine learning project focused on classifying air quality using pollutant measurements.
 
-**Research & engineering work**
+The central research question is whether machine learning models can generalize across different cities, time periods, and datasets — rather than simply performing well on familiar observations.
 
-- Worked with the City Hour Air Quality dataset containing observations from 26 Indian cities.
-- Processed a dataset of 578,795 rows and 14 columns.
-- Investigated pollutant-based classification using PM2.5, PM10, NO, NO2, NOx, NH3, CO, SO2, O3, and Benzene.
+This project involves the complete workflow, from data preparation and leakage prevention to model comparison, evaluation, and deployment.
+
+</font>
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171817">
+
+<font color="#D17B60">THE RESEARCH & ENGINEERING</font>
+
+<font color="#E8D8C5">
+
+- Worked with the City Hour Air Quality dataset covering 26 Indian cities.
+- Processed 578,795 observations across 14 columns.
+- Investigated pollutant measurements including PM2.5, PM10, NO, NO2, NOx, NH3, CO, SO2, O3, and Benzene.
 - Removed AQI leakage from the predictive feature set.
-- Compared machine learning models and evaluated performance using accuracy and macro F1-score.
-- Tuned a Random Forest classifier and built a reusable prediction pipeline.
-- Developed a Streamlit interface supporting manual predictions and CSV uploads.
+- Compared machine learning models using multiple evaluation metrics.
+- Performed hyperparameter tuning for the selected Random Forest model.
+- Built a reusable prediction pipeline with saved model and imputation artifacts.
+- Developed an interactive Streamlit application for manual predictions and CSV uploads.
 
-**Final selected model — Random Forest**
+</font>
 
-| Configuration | Value |
+<font color="#87947A">SELECTED MODEL · RANDOM FOREST</font>
+
+| Parameter | Configuration |
 |:--|:--|
 | Estimators | 200 |
 | Maximum depth | 10 |
 | Minimum samples per leaf | 5 |
 | Minimum samples to split | 10 |
 | Maximum features | sqrt |
-| Class weighting | Balanced |
+| Class weight | balanced |
 | Random state | 42 |
 
-**Validation results**
+<font color="#D17B60">VALIDATION RESULTS</font>
 
-| Metric | Result |
+| Evaluation metric | Result |
 |:--|--:|
 | Accuracy | **59.54%** |
 | Macro F1-score | **55.44%** |
 
-<sub>These are validation results, not final test-set results.</sub>
+<font color="#B88A70">These are validation metrics, not final test-set results.</font>
 
-**Stack**
+<font color="#87947A">TECHNOLOGY</font>
 
 `Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Streamlit` `Joblib`
 
-**Repository:** [air-quality-classification](https://github.com/Fatimaaasaleem/air-quality-classification)
+<br>
 
----
+[VIEW REPOSITORY →](https://github.com/Fatimaaasaleem/air-quality-classification)
 
-### 02 — Talking Tomatoes
+</td>
+</tr>
+</table>
 
-<sub>PERSONAL PROJECT · AI APPLICATION · SOFTWARE ENGINEERING</sub>
-
-**An AI-powered movie and television companion.**
-
-Talking Tomatoes is a personal project built around a simple idea: discovering what to watch should feel more like talking to someone who understands your taste than scrolling through endless lists.
-
-It combines conversational AI with movie and television metadata to create a more personalized discovery experience.
-
-**What it can do**
-
-- Conversational movie and TV recommendations.
-- Search and discover titles using TMDB.
-- Maintain personal watchlists and viewing history.
-- Store user preferences and ratings.
-- Generate personalized recommendations.
-- Collect feedback on recommendations.
-- Track television progress with spoiler-aware context.
-- Retrieve episode and season information while respecting viewing progress.
-- Maintain conversation context across multiple turns.
-- Handle API errors, timeouts, connection issues, and rate limits with user-friendly responses.
-
-**Engineering details**
-
-- Gemini integration through an OpenAI-compatible API endpoint.
-- A secondary AI provider integrated into the application.
-- Tool-calling architecture for structured operations.
-- SQLite database for persistent user data.
-- TMDB integration for media discovery and metadata.
-- Separate service and tool-execution layers.
-- Context-window management for conversational history.
-- Spoiler-aware TV episode retrieval.
-- Rating updates, clearing, and recommendation feedback.
-
-**Stack**
-
-`Python` `Streamlit` `SQLite` `Gemini API` `TMDB API` `OpenAI-compatible APIs`
-
-**Repository:** [Talking-Tomatoes](https://github.com/Fatimaaasaleem/Talking-Tomatoes)
-
----
-
-## 04 / MY TOOLBOX
-
-*Tools I've worked with across projects and experiments.*
+<br>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td bgcolor="#292A26">
 
-**LANGUAGES & DATA**
+<font color="#D17B60">PROJECT 02 · ARTIFICIAL INTELLIGENCE · PERSONAL SOFTWARE</font>
 
-![Python](https://img.shields.io/badge/Python-292A26?style=flat-square&logo=python&logoColor=D17B60)
-![SQL](https://img.shields.io/badge/SQL-292A26?style=flat-square&logo=postgresql&logoColor=E8D8C5)
-![Pandas](https://img.shields.io/badge/Pandas-292A26?style=flat-square&logo=pandas&logoColor=D17B60)
-![NumPy](https://img.shields.io/badge/NumPy-292A26?style=flat-square&logo=numpy&logoColor=E8D8C5)
+# Talking Tomatoes
 
-**MACHINE LEARNING**
+*Good stories start with good recommendations.*
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-292A26?style=flat-square&logo=scikitlearn&logoColor=D17B60)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-292A26?style=flat-square&logo=plotly&logoColor=E8D8C5)
+An AI-powered movie and television companion designed to make discovering what to watch a more personal and conversational experience.
+
+Instead of relying on endless browsing, Talking Tomatoes combines conversational AI, media metadata, user preferences, and viewing history to create a personalized discovery experience.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td bgcolor="#171817">
 
-**APPLICATION DEVELOPMENT**
+<font color="#D17B60">FEATURES & CAPABILITIES</font>
 
-![Streamlit](https://img.shields.io/badge/Streamlit-292A26?style=flat-square&logo=streamlit&logoColor=D17B60)
-![SQLite](https://img.shields.io/badge/SQLite-292A26?style=flat-square&logo=sqlite&logoColor=E8D8C5)
+<font color="#E8D8C5">
 
-**TOOLS & PLATFORMS**
+- Conversational movie and TV recommendations.
+- Media search and discovery through TMDB.
+- Personalized recommendations based on user preferences.
+- Persistent watchlists and viewing history.
+- Personal ratings and recommendation feedback.
+- Context-aware conversations.
+- TV season and episode information.
+- Spoiler-aware television progress tracking.
+- Structured tool calling for application operations.
+- Friendly error handling for API failures, timeouts, and rate limits.
 
-![Git](https://img.shields.io/badge/Git-292A26?style=flat-square&logo=git&logoColor=D17B60)
-![GitHub](https://img.shields.io/badge/GitHub-292A26?style=flat-square&logo=github&logoColor=E8D8C5)
-![VS Code](https://img.shields.io/badge/VS_Code-292A26?style=flat-square&logo=visualstudiocode&logoColor=D17B60)
+</font>
 
-**APIs & INTEGRATION**
+<font color="#87947A">ENGINEERING UNDER THE HOOD</font>
 
-`Gemini API` · `TMDB API` · `REST APIs`
+<font color="#E8D8C5">
+
+- Gemini integration through an OpenAI-compatible API endpoint.
+- Secondary AI provider integration.
+- SQLite persistence.
+- Modular service and tool-execution architecture.
+- TMDB API integration.
+- Conversation context-window management.
+- Rating updates and clearing operations.
+- Viewing-history-aware recommendation logic.
+- TV progress tracking based on the last watched episode.
+
+</font>
+
+<font color="#B88A70">Spoiler protection is an important part of the experience: the application uses viewing progress to avoid revealing later episodes.</font>
+
+<font color="#87947A">TECHNOLOGY</font>
+
+`Python` `Streamlit` `SQLite` `Gemini API` `TMDB API` `OpenAI-compatible APIs`
+
+<br>
+
+[VIEW REPOSITORY →](https://github.com/Fatimaaasaleem/Talking-Tomatoes)
 
 </td>
 </tr>
@@ -211,58 +253,145 @@ It combines conversational AI with movie and television metadata to create a mor
 
 ---
 
-## 05 / THINGS I'M INTERESTED IN
+## <font color="#D17B60">04 / THE TOOLBOX</font>
 
-| Area | What interests me |
-|:--|:--|
-| Artificial Intelligence | Building useful AI-powered applications. |
-| Machine Learning | Model evaluation, experimentation, and generalization. |
-| Data Science | Finding patterns and making sense of real-world data. |
-| Software Engineering | Designing maintainable, reliable applications. |
-| UI / UX | Creating interfaces with intention and personality. |
-| Creative Development | Turning ideas into working projects. |
+*Technologies I've used across my projects and learning.*
+
+<table>
+<tr>
+<td bgcolor="#171817" width="50%">
+
+<font color="#D17B60">01 — LANGUAGES</font>
+
+![Python](https://img.shields.io/badge/Python-171817?style=flat-square&logo=python&logoColor=D17B60)
+![SQL](https://img.shields.io/badge/SQL-171817?style=flat-square&logo=postgresql&logoColor=E8D8C5)
+
+<br>
+
+<font color="#87947A">02 — DATA & MACHINE LEARNING</font>
+
+![Pandas](https://img.shields.io/badge/Pandas-292A26?style=flat-square&logo=pandas&logoColor=B88A70)
+![NumPy](https://img.shields.io/badge/NumPy-292A26?style=flat-square&logo=numpy&logoColor=E8D8C5)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-292A26?style=flat-square&logo=scikitlearn&logoColor=D17B60)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-292A26?style=flat-square&logo=plotly&logoColor=87947A)
+
+</td>
+<td bgcolor="#292A26" width="50%">
+
+<font color="#B88A70">03 — DEVELOPMENT</font>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-171817?style=flat-square&logo=streamlit&logoColor=D17B60)
+![SQLite](https://img.shields.io/badge/SQLite-171817?style=flat-square&logo=sqlite&logoColor=E8D8C5)
+
+<br>
+
+<font color="#D17B60">04 — TOOLS & PLATFORMS</font>
+
+![Git](https://img.shields.io/badge/Git-171817?style=flat-square&logo=git&logoColor=D17B60)
+![GitHub](https://img.shields.io/badge/GitHub-171817?style=flat-square&logo=github&logoColor=E8D8C5)
+![VS Code](https://img.shields.io/badge/VS_Code-171817?style=flat-square&logo=visualstudiocode&logoColor=87947A)
+![Joblib](https://img.shields.io/badge/Joblib-171817?style=flat-square&logo=python&logoColor=B88A70)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 06 / BEYOND THE TERMINAL
+## <font color="#D17B60">05 / THE INTERESTS</font>
 
-Not everything has to be code.
+<table>
+<tr>
+<td bgcolor="#292A26">
 
-I enjoy good storytelling, thoughtful design, exploring ideas, and learning about things outside my immediate field. I'm particularly fond of movies and television — which, naturally, inspired an entire project of their own.
+<font color="#D17B60">ARTIFICIAL INTELLIGENCE</font>
 
-Also, there's a good chance I'll be talking about my cats, Coco and Aimi.
+Exploring intelligent applications, language models, and practical AI integrations.
 
-*Curiosity is a personality trait and a productivity problem.*
+</td>
+<td bgcolor="#171817">
+
+<font color="#87947A">MACHINE LEARNING</font>
+
+Understanding model behavior, experimentation, evaluation, and generalization.
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171817">
+
+<font color="#B88A70">DATA SCIENCE</font>
+
+Finding patterns, investigating real-world datasets, and turning information into insight.
+
+</td>
+<td bgcolor="#292A26">
+
+<font color="#D17B60">SOFTWARE ENGINEERING</font>
+
+Building applications with maintainability, structure, and usability in mind.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 07 / THE NEXT CHAPTER
+## <font color="#D17B60">06 / OUTSIDE THE TERMINAL</font>
 
-Things I'm working toward:
+<table>
+<tr>
+<td bgcolor="#171817">
 
-- Strengthening my foundations in machine learning and AI.
-- Building more complete, thoughtfully engineered applications.
-- Learning to evaluate models beyond a single performance metric.
-- Improving my software architecture and development practices.
-- Exploring new technologies without losing sight of fundamentals.
-- Turning academic knowledge into practical, meaningful work.
+<font color="#E8D8C5">
+
+I appreciate good storytelling, thoughtful design, creative ideas, and the occasional rabbit hole of learning something completely unrelated to my degree.
+
+Movies and television are a big part of what I enjoy — which explains why I ended up building a movie companion.
+
+I also share my space with two cats, Coco and Aimi, who have absolutely no interest in my project deadlines.
+
+</font>
+
+<font color="#B88A70">A life outside the terminal is still part of the process.</font>
+
+</td>
+</tr>
+</table>
+
+---
+
+## <font color="#D17B60">07 / WHAT'S NEXT</font>
+
+<font color="#E8D8C5">
+
+- Deepen my understanding of machine learning and artificial intelligence.
+- Explore model generalization and robust evaluation.
+- Build more complete, production-minded applications.
+- Improve software architecture and development practices.
+- Experiment with new technologies and creative ideas.
+- Turn academic knowledge into practical engineering experience.
+
+</font>
 
 ---
 
 <div align="center">
 
-## ✦ A LITTLE PROGRESS, EVERY DAY ✦
+<br>
 
-*Still learning. Still building. Still figuring things out.*
+<sub><font color="#B88A70">✦ END OF ENTRY · THE WORK CONTINUES ✦</font></sub>
+
+# Still learning. Still building.
+
+<font color="#D17B60">One project, one problem, one improvement at a time.</font>
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Fatimaaasaleem&color=672F35&style=flat-square&label=PROFILE+VISITORS)
+![Profile Views](https://komarev.com/ghpvc/?username=Fatimaaasaleem&color=672F35&style=flat-square&label=VISITORS)
 
 <br>
 
-<sub>Made with curiosity, persistence, and a little bit of chaos.</sub>
-
-**— Fatima**
+<sub><font color="#87947A">MADE WITH CURIOSITY, PERSISTENCE & A LITTLE CHAOS.</font></sub>
 
 </div>
